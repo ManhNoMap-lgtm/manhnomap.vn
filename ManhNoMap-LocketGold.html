@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ManhNoMap — Cách trở lại phiên bản cũ của Locket Gold</title>
+  <meta name="description" content="Trang hướng dẫn của ManhNoMap về cách quay lại phiên bản cũ của Locket Gold." />
+  <style>
+    :root{ --bg:#0b0f19; --bg-soft:#0f1629; --card:#111a2e; --muted:#a8b3cf; --text:#e7ecff; --line:rgba(255,255,255,.09); --brand:#6aa1ff; --accent:#96f2d7; --radius:14px }
+    [data-theme="light"]{ --bg:#ffffff; --bg-soft:#f7f8fb; --card:#ffffff; --muted:#556070; --text:#0e1320; --line:rgba(15,19,32,.08); --brand:#2b6fff; --accent:#16a34a }
+    *{box-sizing:border-box}
+    body{margin:0; font-family: ui-sans-serif, system-ui; background:var(--bg); color:var(--text)}
+    a{color:#2563eb; text-decoration:none}
+    img{max-width:100%; border-radius:12px; margin-top:12px}
+    .app{display:grid; grid-template-rows:auto 1fr; min-height:100dvh}
+    .topbar{position:sticky; top:0; z-index:40; backdrop-filter:saturate(1.2) blur(8px); background:linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.15)); border-bottom:1px solid var(--line)}
+    [data-theme="light"] .topbar{background:linear-gradient(180deg, rgba(255,255,255,.8), rgba(255,255,255,.6))}
+    .topnav{display:flex; align-items:center; gap:14px; padding:10px 16px}
+    .brand{display:flex; align-items:center; gap:10px; font-weight:800}
+    .logo{width:32px; height:32px; border-radius:10px; display:grid; place-items:center; font-weight:900; color:#0b1220; background:linear-gradient(135deg, var(--brand), var(--accent))}
+    .grow{flex:1}
+    .doc .paper{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:28px; max-width:800px; margin:40px auto}
+    .doc h1{margin:.2rem 0 1rem; font-size:clamp(28px,4vw,40px)}
+    .doc h2{margin:2rem 0 .6rem}
+    .doc p{line-height:1.7}
+    .note{border-left:4px solid var(--brand); background:rgba(255,255,255,.04); padding:12px 14px; border-radius:10px}
+    .footer{margin:24px auto 40px; width:min(1400px,96%); color:var(--muted); font-size:14px; text-align:center}
+  </style>
+</head>
+<body>
+<div class="app" id="app">
+  <header class="topbar">
+    <div class="topnav">
+      <a class="brand" href="#"><div class="logo">M</div><span>ManhNoMap</span></a>
+      <div class="grow"></div>
+    </div>
+  </header>
+
+  <main class="doc">
+    <article class="paper" id="doc">
+      <header>
+        <h1>Cách trở lại phiên bản cũ của Locket Gold</h1>
+        <p class="note"><strong>Lưu ý:</strong> Hãy đọc kỹ hướng dẫn để sử dụng. tránh trường hợp khóa icloud của chúng tôi và không thể đăng xuất khỏi appstore của bạn. các bước hướng dẫn đăng nhập apple id ở dưới.</p>
+      </header>
+
+      <section id="tong-quan">
+        <h2>Tổng quan</h2>
+        <p>Phiên bản 2.8.0: <a href="https://i.loadly.io/minhnguyenkim218" target="_blank">Click ↗</a></p>
+        <ul>
+          <li>Apple ID: <a href="https://idapple.dvsteam.net/share/camsitup24" target="_blank">Click ↗</a> (ID: minhnguyenkim218)</li>
+        </ul>
+        <p style="margin-top:16px; font-weight:bold; color:var(--accent)">Lưu ý: chỉ đăng nhập ID Apple vào App Store, không đăng nhập ở Cài đặt. Bản Locket nào dùng ID Apple đấy.</p>
+        
+        <h3>Bước 1</h3>
+        <p>Đăng nhập ID Apple trên vào App Store.</p>
+        
+        <h3>Bước 2</h3>
+        <p>Xuất hiện dòng bảo mật tài khoản Apple, ấn vào <strong>Lựa chọn khác</strong>.</p>
+        
+        <h3>Bước 3</h3>
+        <p>Ấn vào <strong>Không nâng cấp</strong>.</p>
+        
+        <h3>Bước 4</h3>
+        <p>Quay trở lại web này, ấn vào chữ <strong>Click</strong> sau phiên bản 2.8.0 rồi chọn <strong>Install</strong> để tải về.</p>
+
+        <h3>Bước 5</h3>
+        <p>Mở app Locket, cứ ấn đi ấn lại đến khi vào được thì thôi. Rồi vào App Store đăng xuất iCloud của chúng tôi ra.</p>
+
+        <h3>Bước 6</h3>
+        <p>Nói với cái thằng bán cho các bạn mượn Apple ID để tải Shadowrocket.</p>
+
+        <p><strong>Sao chép dòng này và dán vô Shadowrocket:</strong> <a href="https://raw.githubusercontent.com/DungHoang120401/Nobita/refs/heads/main/Module/CSA_Nobita.conf" target="_blank">https://raw.githubusercontent.com/DungHoang120401/Nobita/refs/heads/main/Module/CSA_Nobita.conf</a></p>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> ManhNoMap. Trang riêng.</div>
+  </footer>
+</div>
+
+<script>
+  document.querySelector('#year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
